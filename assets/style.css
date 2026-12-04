@@ -1,0 +1,317 @@
+
+/* ========================================
+   PREDIKSI PERPUSTAKAAN
+   Tampilan website responsif
+======================================== */
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1e40af;
+    --secondary: #0f172a;
+    --background: #f1f5f9;
+    --white: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --success: #16a34a;
+    --danger: #dc2626;
+    --radius: 12px;
+    --shadow: 0 4px 15px rgba(15, 23, 42, .07);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+.btn,
+a.button {
+    cursor: pointer;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* Header dan navigasi */
+
+header,
+.navbar,
+.topbar {
+    background: var(--white);
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+header h1,
+.navbar h1 {
+    margin: 0;
+    color: var(--primary-dark);
+}
+
+nav,
+.sidebar {
+    background: var(--secondary);
+    color: var(--white);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 20px;
+}
+
+nav a,
+.sidebar a {
+    display: inline-block;
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: inherit;
+    transition: .2s;
+}
+
+nav a:hover,
+.sidebar a:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+/* Area konten */
+
+main,
+.content,
+.main-content,
+.container {
+    width: min(1200px, calc(100% - 40px));
+    margin: 24px auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--secondary);
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+/* Kartu dashboard */
+
+.card,
+.stat-card,
+.info-card,
+.panel {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+}
+
+.card h3,
+.panel h3 {
+    margin-top: 0;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+/* Tombol */
+
+button,
+.btn,
+input[type="submit"] {
+    display: inline-block;
+    border: 0;
+    border-radius: 8px;
+    background: var(--primary);
+    color: var(--white);
+    padding: 10px 16px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+button:hover,
+.btn:hover,
+input[type="submit"]:hover {
+    background: var(--primary-dark);
+}
+
+.btn-success {
+    background: var(--success);
+}
+
+.btn-danger {
+    background: var(--danger);
+}
+
+/* Formulir */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px 12px;
+    margin: 6px 0 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--text);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #bfdbfe;
+    border-color: var(--primary);
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+/* Tabel */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+}
+
+th,
+td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+th {
+    background: #eff6ff;
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+tr:hover td {
+    background: #f8fafc;
+}
+
+/* Notifikasi */
+
+.alert,
+.notification {
+    padding: 14px 18px;
+    margin: 12px 0;
+    border-radius: 8px;
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.alert-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.alert-danger {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* Grid */
+
+.grid,
+.dashboard-grid,
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    color: var(--muted);
+    background: var(--white);
+    border-top: 1px solid var(--border);
+}
+
+/* Tampilan HP */
+
+@media (max-width: 768px) {
+    main,
+    .content,
+    .main-content,
+    .container {
+        width: calc(100% - 24px);
+        margin: 16px auto;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .card,
+    .stat-card,
+    .panel {
+        padding: 15px;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
